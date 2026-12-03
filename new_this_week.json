@@ -1,11 +1,13 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-03",
   "films": [
     "BEHEMOTH!",
-    "Merry Christmas Aubrey Flint"
+    "Merry Christmas Aubrey Flint",
+    "Merry Christmas Aubrey Flint - Subtitled"
   ],
   "runtimes": {
     "BEHEMOTH!": 127,
-    "Merry Christmas Aubrey Flint": 98
+    "Merry Christmas Aubrey Flint": 98,
+    "Merry Christmas Aubrey Flint - Subtitled": 98
   }
 }
